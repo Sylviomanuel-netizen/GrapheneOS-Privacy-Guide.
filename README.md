@@ -1,18 +1,20 @@
 ![BLACKARCH OPS | GrapheneOS Privacy Guide](file_00000000293c81fbab9c8b4f7cf5459b.png)
 
-# BLACKARCH OPS | GrapheneOS Privacy Guide
+<h1 align="center">GrapheneOS Privacy Guide</h1>
 
-![GrapheneOS](https://img.shields.io/badge/GrapheneOS-Privacy-black?style=for-the-badge)
-![Android](https://img.shields.io/badge/Android-Mobile-darkred?style=for-the-badge&logo=android)
-![Google Pixel](https://img.shields.io/badge/Google%20Pixel-Reference-black?style=for-the-badge&logo=google)
-![Linux](https://img.shields.io/badge/Linux-AOSP%20kernel-darkred?style=for-the-badge&logo=linux)
-![Privacy](https://img.shields.io/badge/Privacy-Least%20privilege-black?style=for-the-badge)
-![Security](https://img.shields.io/badge/Security-Defense%20in%20depth-darkred?style=for-the-badge)
-![Sandboxing](https://img.shields.io/badge/Sandboxing-App%20isolation-black?style=for-the-badge)
-![Verified Boot](https://img.shields.io/badge/Verified%20Boot-Integrity-darkred?style=for-the-badge)
-![Open Source](https://img.shields.io/badge/Open%20Source-GrapheneOS-black?style=for-the-badge)
+<p align="center">
+  <img alt="GrapheneOS" src="https://img.shields.io/badge/GrapheneOS-101015?style=for-the-badge&amp;logoColor=E82127">
+  <img alt="Android" src="https://img.shields.io/badge/Android-101015?style=for-the-badge&amp;logo=android&amp;logoColor=E82127">
+  <img alt="Google Pixel" src="https://img.shields.io/badge/Google_Pixel-101015?style=for-the-badge&amp;logo=google&amp;logoColor=E82127">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-101015?style=for-the-badge&amp;logo=linux&amp;logoColor=E82127">
+  <img alt="Privacy" src="https://img.shields.io/badge/Privacy-101015?style=for-the-badge&amp;logoColor=E82127">
+  <img alt="Security" src="https://img.shields.io/badge/Security-101015?style=for-the-badge&amp;logoColor=E82127">
+  <img alt="Sandboxing" src="https://img.shields.io/badge/Sandboxing-101015?style=for-the-badge&amp;logoColor=E82127">
+  <img alt="Verified Boot" src="https://img.shields.io/badge/Verified_Boot-101015?style=for-the-badge&amp;logoColor=E82127">
+  <img alt="Open Source" src="https://img.shields.io/badge/Open_Source-101015?style=for-the-badge&amp;logo=github&amp;logoColor=E82127">
+</p>
 
-**RESEARCH & INVESTIGATION | MOBILE SECURITY**
+<p align="center"><strong>BLACKARCH OPS | Research &amp; Investigation | Mobile Security</strong></p>
 
 [Español](README.es.md) · [Official usage guide](https://grapheneos.org/usage) · [Installation guide](https://github.com/Sylviomanuel-netizen/GrapheneOS-Installation-Guide)
 
@@ -56,3 +58,8 @@ No OS, VPN or browser guarantees anonymity or immunity from attacks. Avoid unnec
 ## Independence
 
 BLACKARCH OPS is an independent educational initiative, not affiliated with or endorsed by GrapheneOS or Google. Credit for GrapheneOS and its security features belongs to the upstream developers.
+
+
+## BLACKARCH OPS portfolio
+
+[Main profile](https://github.com/Sylviomanuel-netizen) · [BlackArch-Android](https://github.com/Sylviomanuel-netizen/BlackArch-Android) · [RestlessOS-Moto-G-2025](https://github.com/Sylviomanuel-netizen/RestlessOS-Moto-G-2025) · [BlackArch-OPS-Dotfiles](https://github.com/Sylviomanuel-netizen/BlackArch-OPS-Dotfiles) · [GrapheneOS-Installation-Guide](https://github.com/Sylviomanuel-netizen/GrapheneOS-Installation-Guide)
