@@ -2,6 +2,8 @@
 
 <h1 align="center">GrapheneOS Privacy Guide</h1>
 
+<p align="center"><strong>BLACKARCH OPS | Research &amp; Investigation</strong></p>
+
 <p align="center">
   <img alt="GrapheneOS" src="https://img.shields.io/badge/GrapheneOS-101015?style=for-the-badge&amp;logoColor=E82127">
   <img alt="Android" src="https://img.shields.io/badge/Android-101015?style=for-the-badge&amp;logo=android&amp;logoColor=E82127">
@@ -14,8 +16,6 @@
   <img alt="Open Source" src="https://img.shields.io/badge/Open_Source-101015?style=for-the-badge&amp;logo=github&amp;logoColor=E82127">
 </p>
 
-<p align="center"><strong>BLACKARCH OPS | Research &amp; Investigation | Mobile Security</strong></p>
-
 [Español](README.es.md) · [Official usage guide](https://grapheneos.org/usage) · [Installation guide](https://github.com/Sylviomanuel-netizen/GrapheneOS-Installation-Guide)
 
 An independent educational guide to mobile privacy and security on supported Google Pixel devices. The Pixel 9 is the reference model; this documentation revision has not been newly device-tested.
@@ -27,7 +27,7 @@ GrapheneOS builds on Android's application isolation and verified boot with addi
 ## Configuration roadmap
 
 | Level | Recommended starting point |
-| --- | --- |
+|:---| --- |
 | Essential | Updates, locked bootloader, strong screen lock, backups and permission review |
 | Intermediate | Profile separation, scoped data access, optional sandboxed Google Play and network permission review |
 | Advanced | USB restrictions, auto-reboot, attestation and threat-model-based hardening |
@@ -35,7 +35,7 @@ GrapheneOS builds on Android's application isolation and verified boot with addi
 ## Research and practical guides
 
 | Module | Documentation |
-| --- | --- |
+|:---| --- |
 | Privacy configuration | [Initial setup and permissions](docs/privacy-configuration.md) |
 | Application isolation | [Profiles, Google Play and scoped access](docs/application-isolation.md) |
 | Network security | [Vanadium, network permissions, VPN and DNS](docs/network-security.md) |
